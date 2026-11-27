@@ -5,6 +5,9 @@ create table if not exists public.tasks (
   completed boolean not null default false
 );
 
+alter table public.tasks
+  add column if not exists completed boolean not null default false;
+
 alter table public.tasks enable row level security;
 
 drop policy if exists "Public demo access" on public.tasks;
@@ -18,3 +21,5 @@ create policy "Public demo access"
 grant usage on schema public to anon;
 grant select, insert, update, delete on table public.tasks to anon;
 grant usage, select on sequence public.tasks_id_seq to anon;
+
+notify pgrst, 'reload schema';
