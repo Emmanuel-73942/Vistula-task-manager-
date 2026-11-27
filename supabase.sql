@@ -15,5 +15,6 @@ create policy "Public demo access"
   using (true)
   with check (true);
 
-grant select, insert, update, delete on public.tasks to anon;
+grant usage on schema public to anon;
+grant select, insert, update, delete on table public.tasks to anon;
 grant usage, select on sequence public.tasks_id_seq to anon;
