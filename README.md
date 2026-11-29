@@ -22,4 +22,5 @@ Only a public publishable (or legacy `anon`) key belongs in frontend configurati
 
 ## Team collaboration
 
-The required incoming and outgoing partner Pull Requests have not been completed yet, so their links will be added here after they are merged. The assignment requires the partner to add `contribution.html` and `contribution.json` to this repository through an incoming Pull Request; do not create or merge those files directly as the repository owner.
+- My contribution to my partner’s repository: https://github.com/74017-audrey/vistula--task--manager/pull/1
+- My partner’s contribution to my repository: https://github.com/Emmanuel-73942/Vistula-task-manager-/pull/1/changes
